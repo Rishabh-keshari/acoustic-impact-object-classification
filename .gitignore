@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and secrets
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local dataset and generated audio/model files
+dataset/
+dataset/**
+*.npy
+*.wav
+*.npz
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Pixi environments
+.pixi/*
+!.pixi/config.toml
