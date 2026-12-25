@@ -12,7 +12,7 @@ Five impact-object classes are covered:
 - Metal coin
 - Metal keys
 
-The notebook's recorded dataset contains **250 samples (50 per class)**. Audio recordings and trained model files are intentionally not included in this repository; see [Dataset setup](#dataset-setup).
+The repository includes our self-collected dataset of 250 impact recordings (50 per class). Each recording is stored in both `.npy` and `.wav` formats, resulting in 500 files occupying approximately 6.91 MB.
 
 ## Signal acquisition
 
@@ -114,7 +114,7 @@ dataset/
 └── metal_keys/
 ```
 
-The `.wav` files can be retained alongside the `.npy` files, but the notebook loads `.npy` files. The raw dataset is excluded from Git by `.gitignore`; do not commit recordings unless the team has permission to publish them.
+The `.wav` files can be retained alongside the `.npy` files, but the notebook loads `.npy` files.The dataset is included in the repository under `dataset/`. Each of the five class folders contains 50 normalized `.npy` recordings and 50 corresponding `.wav` files.
 
 ## Run
 
