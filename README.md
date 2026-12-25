@@ -13,7 +13,7 @@ Five impact-object classes are covered:
 - Metal coin
 - Metal keys
 
-The repository includes our self-collected dataset of 250 impact recordings (50 per class). Each recording is stored in both `.npy` and `.wav` formats, resulting in 500 files occupying approximately 6.91 MB.
+The repository includes our self-collected dataset of 250 impact recordings (50 per class). Each recording is stored in both `.npy` and `.wav` formats.
 
 ## Signal acquisition
 
