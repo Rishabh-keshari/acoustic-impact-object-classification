@@ -154,4 +154,4 @@ The supplied files implement live acoustic acquisition and offline feature extra
 
 ## Team contributions
 
-This was developed as a group project. Add the team members and briefly identify individual contributions here before publishing, if required by the course or team agreement.
+This was developed as a group project.
