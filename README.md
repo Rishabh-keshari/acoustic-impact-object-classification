@@ -1,3 +1,4 @@
+
 # Acoustic Impact Object Classification
 
 A group project exploring classification of objects from the acoustic transients produced when they strike a wooden tabletop. The repository contains the live audio-acquisition script and the Jupyter notebook used for feature analysis and offline model training.
@@ -62,9 +63,15 @@ In the notebook as currently written, outlier handling and mutual-information fe
 
 ```text
 acoustic-impact-object-classification/
+├── dataset/
+│   ├── hand_palm/
+│   ├── notebook/
+│   ├── plastic_pen/
+│   ├── metal_coin/
+│   └── metal_keys/
 ├── acoustic_main.ipynb   # Feature extraction, EDA and model training
 ├── data_acquire.py       # Microphone-based impact transient acquisition
-├── requirements.txt     # Python dependencies
+├── requirements.txt      # Python dependencies
 ├── README.md
 ├── .gitignore
 └── .gitattributes
@@ -103,7 +110,9 @@ For microphone acquisition, ensure that the operating system grants microphone a
 
 ## Dataset setup
 
-The notebook expects one folder per class under a local `dataset/` directory. Place the `.npy` recordings in this structure:
+The self-collected dataset is already included in the repository under the `dataset/` directory. No separate dataset download or manual copying is required after cloning the repository.
+
+The directory contains five class folders:
 
 ```text
 dataset/
@@ -114,7 +123,12 @@ dataset/
 └── metal_keys/
 ```
 
-The `.wav` files can be retained alongside the `.npy` files, but the notebook loads `.npy` files.The dataset is included in the repository under `dataset/`. Each of the five class folders contains 50 normalized `.npy` recordings and 50 corresponding `.wav` files.
+Each class folder contains:
+
+- 50 normalized `.npy` recordings used by the feature extraction and classification notebook.
+- 50 corresponding `.wav` recordings for audio playback and signal inspection.
+
+The notebook loads the `.npy` recordings directly from the corresponding class folders using relative paths. Run it from the repository root to ensure the dataset paths resolve correctly.
 
 ## Run
 
