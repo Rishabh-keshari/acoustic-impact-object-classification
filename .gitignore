@@ -1,4 +1,4 @@
-# Python
+﻿# Python
 __pycache__/
 *.py[cod]
 *$py.class
@@ -12,11 +12,7 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 
-# Local dataset and generated audio/model files
-dataset/
-dataset/**
-*.npy
-*.wav
+# Generated model files
 *.npz
 
 # OS/editor files
